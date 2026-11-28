@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | VELORA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>FREE SHIPPING ON ORDERS ABOVE NPR 3000</p>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <h1>VELORA</h1>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="wishlist.html">Wishlist</a>
+                <a href="cart.html">Cart</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section">
+
+        <h2>YOUR SHOPPING CART</h2>
+
+        <div class="cart-container">
+
+            <!-- Cart Product -->
+            <div class="cart-item">
+
+                <img src="images/products/t-shirt.jpg" alt="Oversized T-Shirt">
+
+                <div class="cart-item-info">
+
+                    <h3>Oversized T-Shirt</h3>
+
+                    <p>Size: M</p>
+
+                    <p class="price">NPR 1,200</p>
+
+                    <label for="cart-quantity">Quantity:</label>
+
+                    <input type="number" id="cart-quantity" value="1" min="1">
+
+                </div>
+
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+
+                <h3>ORDER SUMMARY</h3>
+
+                <div class="summary-row">
+                    <p>Subtotal</p>
+                    <p>NPR 1,200</p>
+                </div>
+
+                <div class="summary-row">
+                    <p>Shipping</p>
+                    <p>FREE</p>
+                </div>
+
+                <hr>
+
+                <div class="summary-row total">
+                    <p>Total</p>
+                    <p>NPR 1,200</p>
+                </div>
+
+                <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+
+                <a href="shop.html" class="continue-shopping">
+                    CONTINUE SHOPPING
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>VELORA</h2>
+        <p>Wear Your Identity.</p>
+        <p>© 2026 VELORA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
